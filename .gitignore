@@ -1,0 +1,5 @@
+kit/
+work/
+transcripts.tar.gz
+*.tar.gz
+__pycache__/
